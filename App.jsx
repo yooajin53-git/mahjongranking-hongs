@@ -442,7 +442,7 @@ export default function App() {
               onClick={() => setSelectedMonth('current')}
               className={`px-3 py-1 rounded-lg transition ${
                 selectedMonth === 'current'
-                  ? 'bg-orange-500 text-white'
+                  ? 'bg-lime-600 text-white'
                   : 'bg-gray-700 text-gray-300 hover:bg-gray-600'
               }`}
             >
@@ -452,7 +452,7 @@ export default function App() {
               onClick={() => setSelectedMonth('all')}
               className={`px-3 py-1 rounded-lg transition ${
                 selectedMonth === 'all'
-                  ? 'bg-orange-500 text-white'
+                  ? 'bg-lime-600 text-white'
                   : 'bg-gray-700 text-gray-300 hover:bg-gray-600'
               }`}
             >
